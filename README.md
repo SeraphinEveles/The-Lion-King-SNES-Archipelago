@@ -67,6 +67,11 @@ It needs PopTracker 0.26.2 or newer.
 `python tools/build.py` packs everything into `dist/`. The [documentation](DOCUMENTATION.md#building) covers the ROM patch and the
 tracker data.
 
+## AI disclosure
+
+This project was made with Claude, an AI model by Anthropic. Claude wrote the Archipelago world, the ROM patch, the clients, the
+PopTracker pack and the documentation, and ran the automated tests. The maps and icons are captured from the game, not AI-generated.
+
 ## Credits
 
 The Lion King for SNES was developed by Westwood Studios, published by Virgin Interactive and is based on the Disney film. The map and
