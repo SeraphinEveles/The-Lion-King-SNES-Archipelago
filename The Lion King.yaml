@@ -1,0 +1,30 @@
+name: Player{number}
+description: The Lion King (SNES)
+game: The Lion King
+requires:
+  version: 0.6.8
+
+The Lion King:
+  # scar         throw Scar off Pride Rock
+  # all_levels   clear all ten levels
+  goal: scar
+
+  levels_required: 6             # 0 to 9, levels to clear before Pride Rock opens
+
+  # the_pridelands or surprise_me
+  starting_level: the_pridelands
+
+  # Moves Simba has to find. Leave one out and he knows it from the start. [] shuffles none
+  shuffled_moves: [Climb, Roar, Roll, Slash, Throw]
+
+  health_pickup_checks: true     # grubs and beetles that heal are checks, 51 locations
+  checkpoint_checks: true        # touching a checkpoint is a check, 11 locations
+  bonus_stages: true             # Bug Toss and the three Bug Hunts, 20 locations
+
+  red_beetles: 4                 # 0 to 4, each makes the health meter longer
+  blue_beetles: 6                # 0 to 6, each makes the roar meter longer
+  trap_percentage: 10            # 0 to 100, share of the filler that is traps
+  death_link: false
+
+  progression_balancing: 50
+  accessibility: full

@@ -1,0 +1,19 @@
+{
+ "name": "The Lion King Archipelago",
+ "game_name": "The Lion King",
+ "package_uid": "lion_king_snes_ap",
+ "package_version": "1.0.0",
+ "platform": "snes",
+ "author": "SeraphinEveles",
+ "min_poptracker_version": "0.26.2",
+ "target_poptracker_version": "0.36.0",
+ "versions_url": "https://raw.githubusercontent.com/SeraphinEveles/The-Lion-King-SNES-Archipelago/main/tracker/versions.json",
+ "variants": {
+  "standard": {
+   "display_name": "Map Tracker",
+   "flags": [
+    "ap"
+   ]
+  }
+ }
+}

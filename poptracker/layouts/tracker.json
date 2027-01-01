@@ -1,0 +1,236 @@
+{
+ "tracker_default": {
+  "type": "container",
+  "background": "#1c1024",
+  "content": {
+   "type": "dock",
+   "content": [
+    {
+     "type": "array",
+     "dock": "left",
+     "orientation": "vertical",
+     "content": [
+      {
+       "type": "group",
+       "header": "Moves",
+       "content": {
+        "type": "itemgrid",
+        "item_size": "52,52",
+        "item_margin": "3,3",
+        "h_alignment": "center",
+        "rows": [
+         [
+          "climb",
+          "roar",
+          "roll",
+          "slash",
+          "throw"
+         ]
+        ]
+       }
+      },
+      {
+       "type": "group",
+       "header": "Levels",
+       "content": {
+        "type": "itemgrid",
+        "item_size": "72,48",
+        "item_margin": "3,3",
+        "h_alignment": "center",
+        "rows": [
+         [
+          "level0",
+          "level1",
+          "level2"
+         ],
+         [
+          "level3",
+          "level4",
+          "level5"
+         ],
+         [
+          "level6",
+          "level7",
+          "level8"
+         ]
+        ]
+       }
+      },
+      {
+       "type": "group",
+       "header": "Bonus Stages",
+       "content": {
+        "type": "itemgrid",
+        "item_size": "60,40",
+        "item_margin": "3,3",
+        "h_alignment": "center",
+        "rows": [
+         [
+          "level10",
+          "level11",
+          "level12",
+          "level13"
+         ]
+        ]
+       }
+      },
+      {
+       "type": "group",
+       "header": "Upgrades",
+       "content": {
+        "type": "itemgrid",
+        "item_size": "44,44",
+        "item_margin": "3,3",
+        "h_alignment": "center",
+        "rows": [
+         [
+          "red",
+          "blue"
+         ]
+        ]
+       }
+      },
+      {
+       "type": "group",
+       "header": "Pride Rock",
+       "content": {
+        "type": "itemgrid",
+        "item_size": "60,44",
+        "item_margin": "3,3",
+        "h_alignment": "center",
+        "rows": [
+         [
+          "cleared",
+          "needed"
+         ]
+        ]
+       }
+      },
+      {
+       "type": "group",
+       "header": "Seed Options",
+       "content": {
+        "type": "itemgrid",
+        "item_size": "34,34",
+        "item_margin": "3,3",
+        "h_alignment": "center",
+        "rows": [
+         [
+          "health_checks",
+          "checkpoint_checks",
+          "bonus_stages",
+          "all_levels"
+         ]
+        ]
+       }
+      },
+      {
+       "type": "group",
+       "header": "Pinned",
+       "content": {
+        "type": "recentpins",
+        "style": "wrapped",
+        "compact": true
+       }
+      }
+     ]
+    },
+    {
+     "type": "tabbed",
+     "tabs": [
+      {
+       "title": "Levels",
+       "content": {
+        "type": "map",
+        "maps": [
+         "levels"
+        ]
+       }
+      },
+      {
+       "title": "Pridelands",
+       "content": {
+        "type": "map",
+        "maps": [
+         "level0"
+        ]
+       }
+      },
+      {
+       "title": "Can't Wait",
+       "content": {
+        "type": "map",
+        "maps": [
+         "level1"
+        ]
+       }
+      },
+      {
+       "title": "Graveyard",
+       "content": {
+        "type": "map",
+        "maps": [
+         "level2"
+        ]
+       }
+      },
+      {
+       "title": "Exile",
+       "content": {
+        "type": "map",
+        "maps": [
+         "level4"
+        ]
+       }
+      },
+      {
+       "title": "Hakuna Matata",
+       "content": {
+        "type": "map",
+        "maps": [
+         "level5"
+        ]
+       }
+      },
+      {
+       "title": "Destiny",
+       "content": {
+        "type": "map",
+        "maps": [
+         "level6"
+        ]
+       }
+      },
+      {
+       "title": "Be Prepared",
+       "content": {
+        "type": "map",
+        "maps": [
+         "level7"
+        ]
+       }
+      },
+      {
+       "title": "Return",
+       "content": {
+        "type": "map",
+        "maps": [
+         "level8"
+        ]
+       }
+      },
+      {
+       "title": "Pride Rock",
+       "content": {
+        "type": "map",
+        "maps": [
+         "level9"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

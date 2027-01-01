@@ -1,0 +1,167 @@
+[
+ {
+  "name": "Climb",
+  "type": "toggle",
+  "img": "images/items/climb.png",
+  "codes": "climb"
+ },
+ {
+  "name": "Roar",
+  "type": "toggle",
+  "img": "images/items/roar.png",
+  "codes": "roar"
+ },
+ {
+  "name": "Roll",
+  "type": "toggle",
+  "img": "images/items/roll.png",
+  "codes": "roll"
+ },
+ {
+  "name": "Slash",
+  "type": "toggle",
+  "img": "images/items/slash.png",
+  "codes": "slash"
+ },
+ {
+  "name": "Throw",
+  "type": "toggle",
+  "img": "images/items/throw.png",
+  "codes": "throw"
+ },
+ {
+  "name": "The Pridelands Access",
+  "type": "toggle",
+  "img": "images/items/level0.png",
+  "codes": "level0"
+ },
+ {
+  "name": "Can't Wait to Be King Access",
+  "type": "toggle",
+  "img": "images/items/level1.png",
+  "codes": "level1"
+ },
+ {
+  "name": "Elephant Graveyard Access",
+  "type": "toggle",
+  "img": "images/items/level2.png",
+  "codes": "level2"
+ },
+ {
+  "name": "The Stampede Access",
+  "type": "toggle",
+  "img": "images/items/level3.png",
+  "codes": "level3"
+ },
+ {
+  "name": "Simba's Exile Access",
+  "type": "toggle",
+  "img": "images/items/level4.png",
+  "codes": "level4"
+ },
+ {
+  "name": "Hakuna Matata Access",
+  "type": "toggle",
+  "img": "images/items/level5.png",
+  "codes": "level5"
+ },
+ {
+  "name": "Simba's Destiny Access",
+  "type": "toggle",
+  "img": "images/items/level6.png",
+  "codes": "level6"
+ },
+ {
+  "name": "Be Prepared Access",
+  "type": "toggle",
+  "img": "images/items/level7.png",
+  "codes": "level7"
+ },
+ {
+  "name": "Simba's Return Access",
+  "type": "toggle",
+  "img": "images/items/level8.png",
+  "codes": "level8"
+ },
+ {
+  "name": "Bug Toss Access",
+  "type": "toggle",
+  "img": "images/items/level10.png",
+  "codes": "level10"
+ },
+ {
+  "name": "Bug Hunt I Access",
+  "type": "toggle",
+  "img": "images/items/level11.png",
+  "codes": "level11"
+ },
+ {
+  "name": "Bug Hunt II Access",
+  "type": "toggle",
+  "img": "images/items/level12.png",
+  "codes": "level12"
+ },
+ {
+  "name": "Bug Hunt III Access",
+  "type": "toggle",
+  "img": "images/items/level13.png",
+  "codes": "level13"
+ },
+ {
+  "name": "Red Beetles",
+  "type": "consumable",
+  "img": "images/items/red.png",
+  "codes": "red",
+  "max_quantity": 4
+ },
+ {
+  "name": "Blue Beetles",
+  "type": "consumable",
+  "img": "images/items/blue.png",
+  "codes": "blue",
+  "max_quantity": 6
+ },
+ {
+  "name": "Levels cleared",
+  "type": "consumable",
+  "img": "images/checks/clear.png",
+  "codes": "cleared",
+  "max_quantity": 9
+ },
+ {
+  "name": "Levels needed for Pride Rock",
+  "type": "consumable",
+  "img": "images/items/level9.png",
+  "codes": "needed",
+  "initial_quantity": 6,
+  "min_quantity": 0,
+  "max_quantity": 9
+ },
+ {
+  "name": "Health pickups are checks",
+  "type": "toggle",
+  "img": "images/checks/grub.png",
+  "codes": "health_checks",
+  "initial_active_state": true
+ },
+ {
+  "name": "Checkpoints are checks",
+  "type": "toggle",
+  "img": "images/checks/checkpoint.png",
+  "codes": "checkpoint_checks",
+  "initial_active_state": true
+ },
+ {
+  "name": "Bonus stages are checks",
+  "type": "toggle",
+  "img": "images/checks/bugs.png",
+  "codes": "bonus_stages",
+  "initial_active_state": true
+ },
+ {
+  "name": "Goal: clear all levels",
+  "type": "toggle",
+  "img": "images/items/all_levels.png",
+  "codes": "all_levels"
+ }
+]

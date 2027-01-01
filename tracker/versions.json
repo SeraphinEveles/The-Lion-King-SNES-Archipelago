@@ -1,0 +1,12 @@
+{
+  "versions": [
+    {
+      "package_version": "1.0.0",
+      "download_url": "https://github.com/SeraphinEveles/The-Lion-King-SNES-Archipelago/releases/download/pt1.0/lion-king-poptracker.zip",
+      "sha256": "30503defe7550c6e7877ff6365742fe353b96422f69242e38b533768cff81847",
+      "changelog": [
+        "First release: maps of nine levels and an overview of all levels and bonus stages, tracked automatically."
+      ]
+    }
+  ]
+}

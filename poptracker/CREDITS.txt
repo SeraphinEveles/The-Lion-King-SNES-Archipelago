@@ -1,0 +1,3 @@
+The Lion King for SNES was developed by Westwood Studios and published by Virgin Interactive, based on the Disney film.
+The icons and maps are captured from the game and belong to their owners.
+Pack scripts: MIT license.
